@@ -1,0 +1,33 @@
+{
+  "name": "opencode-rebalancer",
+  "version": "1.0.0",
+  "description": "Model routing rebalancer for OpenCode — analyze usage data, optimize provider distribution, track changes.",
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "model-routing",
+    "rebalancer",
+    "provider-optimization",
+    "rate-limits"
+  ],
+  "license": "MIT",
+  "author": "s-w-choi <https://github.com/s-w-choi>",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/s-w-choi/opencode-rebalancer"
+  },
+  "files": [
+    "skills/",
+    "templates/",
+    "postinstall.mjs",
+    "preuninstall.mjs",
+    "README.md"
+  ],
+  "scripts": {
+    "postinstall": "node postinstall.mjs",
+    "preuninstall": "node preuninstall.mjs"
+  }
+}
